@@ -1,0 +1,20 @@
+{
+  "name": "vv-login",
+  "version": "1.0.0",
+  "description": "VV Login with a React frontend and a separate Express API",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "bun --watch backend/server.ts",
+    "dev:frontend": "bun run --cwd frontend dev",
+    "start:backend": "bun backend/server.ts",
+    "typecheck:backend": "bun x tsc --noEmit -p backend/tsconfig.json",
+    "typecheck:frontend": "bun run --cwd frontend typecheck",
+    "build:frontend": "bun run --cwd frontend build"
+  },
+  "license": "MIT"
+}
